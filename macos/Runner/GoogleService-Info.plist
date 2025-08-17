@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>177345958779-75gcta4aqt9bm8esjh0g3mepe1ugvcqf.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.177345958779-75gcta4aqt9bm8esjh0g3mepe1ugvcqf</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDl14VE3u9oEvbktTU42g1Va1ZhyFFFZBo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>177345958779</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.training.priceInsight</string>
+	<key>PROJECT_ID</key>
+	<string>realtime-price-insight</string>
+	<key>STORAGE_BUCKET</key>
+	<string>realtime-price-insight.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:177345958779:ios:434ab15b299d3abae823de</string>
+</dict>
+</plist>

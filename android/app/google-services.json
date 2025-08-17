@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "177345958779",
+    "project_id": "realtime-price-insight",
+    "storage_bucket": "realtime-price-insight.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177345958779:android:df6f281bda29a920e823de",
+        "android_client_info": {
+          "package_name": "com.training.price_insight"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "177345958779-dvr0i18sqbr22137lu01g4orh5q9ln7n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDDyxjjUhfPJqElfAVx1iGbPsrEXFmcFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "177345958779-dvr0i18sqbr22137lu01g4orh5q9ln7n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
